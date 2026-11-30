@@ -103,16 +103,6 @@ export default class FactoryChip extends View {
         .child(div().flex_1().min_w(0).truncate().text_size(11.5).text_color(t.muted).child(`${e.class ?? ""} ${e.file ?? ""}:${e.line ?? ""}`))));
   }
 
-  kids(d, t) {
-    const steps = {};
-    for (const sec of shared("factory.feed")?.sections ?? []) for (const r of sec.rows) if (r.job) steps[r.job.slug] ??= r.job;
-    if (!d.kids.length) return this.text("no child jobs yet", t.dim);
-    return v_flex().gap(3).children(d.kids.map((k) => h_flex().gap(6).items_center()
-      .child(this.tag(k.status, k.status === "running" ? t.working : k.status === "done" ? t.ansi2 : t.dim))
-      .child(div().flex_1().min_w(0).truncate().text_size(12).child(k.slug))
-      .child(div().flex_none().text_size(11).text_color(t.dim).child(steps[k.slug]?.step ?? ""))));
-  }
-
   // What an unfolded card adds: the row's other lines, its detail, links, actions.
   more(row, i, t) {
     const d = row.detail ?? {};
@@ -133,7 +123,6 @@ export default class FactoryChip extends View {
         .when(Boolean(prop.diff), (el) => el.child(this.fold(`diff:${row.key}`, "diff", () => this.mono(prop.diff, t), t))))
       .when(d.repo !== undefined, (el) => el.child(this.pr(d, t)))
       .when(Boolean(d.gate), (el) => el.child(this.fold(`gate:${row.key}`, `gate ${row.job?.gate ?? ""}`, () => this.text(d.gate, t.foreground), t)))
-      .when(Boolean(d.kids), (el) => el.child(this.kids(d, t)))
       .when(d.path !== undefined, (el) => el.child(this.text(d.path ?? "", t.dim)))
       .when(links.length > 0 || actions.length > 0, (el) => el.child(h_flex().pt(2).gap(6).flex_wrap()
         .children(links)
