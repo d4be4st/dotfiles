@@ -98,22 +98,22 @@
         },
         {
           "ccw": {
-            "assignment_type": "raw",
-            "code": 170,
-            "hex": "0x00AA",
-            "kind": "raw",
-            "label": "Volume down",
+            "assignment_type": "shortcut",
+            "code": 3375,
+            "hex": "0x0D2F",
+            "kind": "shortcut",
+            "label": "Ctrl+Alt+Cmd+[",
             "profile": "unicode-hex-osx",
-            "raw_label": "Volume down"
+            "raw_label": "Ctrl+Alt+Cmd+["
           },
           "cw": {
-            "assignment_type": "raw",
-            "code": 169,
-            "hex": "0x00A9",
-            "kind": "raw",
-            "label": "Volume up",
+            "assignment_type": "shortcut",
+            "code": 3376,
+            "hex": "0x0D30",
+            "kind": "shortcut",
+            "label": "Ctrl+Alt+Cmd+]",
             "profile": "unicode-hex-osx",
-            "raw_label": "Volume up"
+            "raw_label": "Ctrl+Alt+Cmd+]"
           },
           "encoder": 2
         },
@@ -371,20 +371,20 @@
           "row": 0
         },
         {
-          "assignment_type": "raw",
-          "code": 168,
+          "assignment_type": "shortcut",
+          "code": 2577,
           "col": 6,
           "color": [
             0,
             88,
             133
           ],
-          "hex": "0x00A8",
+          "hex": "0x0A11",
           "index": 13,
-          "kind": "raw",
-          "label": "Mute",
+          "kind": "shortcut",
+          "label": "Shift+Cmd+N",
           "profile": "unicode-hex-osx",
-          "raw_label": "Mute",
+          "raw_label": "Shift+Cmd+N",
           "row": 4
         },
         {
@@ -834,20 +834,20 @@
           "row": 6
         },
         {
-          "assignment_type": "raw",
-          "code": 43,
+          "assignment_type": "modifier",
+          "code": 229,
           "col": 0,
           "color": [
             0,
             88,
             133
           ],
-          "hex": "0x002B",
+          "hex": "0x00E5",
           "index": 39,
-          "kind": "raw",
-          "label": "Tab",
+          "kind": "modifier",
+          "label": "R Shift",
           "profile": "unicode-hex-osx",
-          "raw_label": "Tab",
+          "raw_label": "R Shift",
           "row": 6
         },
         {
@@ -997,20 +997,22 @@
         },
         {
           "ccw": {
-            "assignment_type": "special",
-            "code": 30760,
-            "hex": "0x7828",
-            "kind": "special",
-            "label": "Brightness −",
-            "raw_label": "Brightness −"
+            "assignment_type": "shortcut",
+            "code": 2077,
+            "hex": "0x081D",
+            "kind": "shortcut",
+            "label": "Cmd+Z",
+            "profile": "unicode-hex-osx",
+            "raw_label": "Cmd+Z"
           },
           "cw": {
-            "assignment_type": "special",
-            "code": 30759,
-            "hex": "0x7827",
-            "kind": "special",
-            "label": "Brightness +",
-            "raw_label": "Brightness +"
+            "assignment_type": "shortcut",
+            "code": 2589,
+            "hex": "0x0A1D",
+            "kind": "shortcut",
+            "label": "Shift+Cmd+Z",
+            "profile": "unicode-hex-osx",
+            "raw_label": "Shift+Cmd+Z"
           },
           "encoder": 2
         },
@@ -1899,20 +1901,22 @@
         },
         {
           "ccw": {
-            "assignment_type": "special",
-            "code": 30760,
-            "hex": "0x7828",
-            "kind": "special",
-            "label": "Brightness −",
-            "raw_label": "Brightness −"
+            "assignment_type": "raw",
+            "code": 170,
+            "hex": "0x00AA",
+            "kind": "raw",
+            "label": "Volume down",
+            "profile": "unicode-hex-osx",
+            "raw_label": "Volume down"
           },
           "cw": {
-            "assignment_type": "special",
-            "code": 30759,
-            "hex": "0x7827",
-            "kind": "special",
-            "label": "Brightness +",
-            "raw_label": "Brightness +"
+            "assignment_type": "raw",
+            "code": 169,
+            "hex": "0x00A9",
+            "kind": "raw",
+            "label": "Volume up",
+            "profile": "unicode-hex-osx",
+            "raw_label": "Volume up"
           },
           "encoder": 2
         },
@@ -1939,20 +1943,20 @@
       "index": 2,
       "keys": [
         {
-          "assignment_type": "raw",
-          "code": 83,
+          "assignment_type": "shortcut",
+          "code": 2592,
           "col": 3,
           "color": [
-            40,
-            40,
-            40
+            0,
+            255,
+            0
           ],
-          "hex": "0x0053",
+          "hex": "0x0A20",
           "index": 0,
-          "kind": "raw",
-          "label": "Num lock",
+          "kind": "shortcut",
+          "label": "Shift+Cmd+3",
           "profile": "unicode-hex-osx",
-          "raw_label": "Num lock",
+          "raw_label": "Shift+Cmd+3",
           "row": 0
         },
         {
@@ -1973,20 +1977,20 @@
           "row": 4
         },
         {
-          "assignment_type": "raw",
-          "code": 71,
+          "assignment_type": "shortcut",
+          "code": 2591,
           "col": 2,
           "color": [
-            40,
-            40,
-            40
+            0,
+            255,
+            0
           ],
-          "hex": "0x0047",
+          "hex": "0x0A1F",
           "index": 2,
-          "kind": "raw",
-          "label": "Scroll lock",
+          "kind": "shortcut",
+          "label": "Shift+Cmd+2",
           "profile": "unicode-hex-osx",
-          "raw_label": "Scroll lock",
+          "raw_label": "Shift+Cmd+2",
           "row": 0
         },
         {
@@ -2092,20 +2096,20 @@
           "row": 0
         },
         {
-          "assignment_type": "raw",
-          "code": 70,
+          "assignment_type": "shortcut",
+          "code": 2590,
           "col": 1,
           "color": [
-            40,
-            40,
-            40
+            0,
+            255,
+            0
           ],
-          "hex": "0x0046",
+          "hex": "0x0A1E",
           "index": 9,
-          "kind": "raw",
-          "label": "Print",
+          "kind": "shortcut",
+          "label": "Shift+Cmd+1",
           "profile": "unicode-hex-osx",
-          "raw_label": "Print",
+          "raw_label": "Shift+Cmd+1",
           "row": 0
         },
         {
@@ -2143,37 +2147,37 @@
           "row": 4
         },
         {
-          "assignment_type": "raw",
-          "code": 170,
+          "assignment_type": "shortcut",
+          "code": 2324,
           "col": 6,
           "color": [
             255,
             0,
-            144
+            0
           ],
-          "hex": "0x00AA",
+          "hex": "0x0914",
           "index": 12,
-          "kind": "raw",
-          "label": "Volume down",
+          "kind": "shortcut",
+          "label": "Ctrl+Cmd+Q",
           "profile": "unicode-hex-osx",
-          "raw_label": "Volume down",
+          "raw_label": "Ctrl+Cmd+Q",
           "row": 0
         },
         {
           "assignment_type": "raw",
-          "code": 169,
+          "code": 168,
           "col": 6,
           "color": [
             255,
             0,
             144
           ],
-          "hex": "0x00A9",
+          "hex": "0x00A8",
           "index": 13,
           "kind": "raw",
-          "label": "Volume up",
+          "label": "Mute",
           "profile": "unicode-hex-osx",
-          "raw_label": "Volume up",
+          "raw_label": "Mute",
           "row": 4
         },
         {
@@ -2381,53 +2385,51 @@
           "row": 5
         },
         {
-          "assignment_type": "raw",
-          "code": 174,
+          "assignment_type": "macro",
+          "code": 30468,
           "col": 6,
           "color": [
             255,
             0,
             144
           ],
-          "hex": "0x00AE",
+          "hex": "0x7704",
           "index": 26,
-          "kind": "raw",
-          "label": "Play / pause",
-          "profile": "unicode-hex-osx",
-          "raw_label": "Play / pause",
+          "kind": "macro",
+          "label": "1p",
+          "raw_label": "1p",
           "row": 1
         },
         {
-          "assignment_type": "raw",
-          "code": 168,
+          "assignment_type": "macro",
+          "code": 30467,
           "col": 6,
           "color": [
-            255,
+            128,
             0,
-            144
+            255
           ],
-          "hex": "0x00A8",
+          "hex": "0x7703",
           "index": 27,
-          "kind": "raw",
-          "label": "Mute",
-          "profile": "unicode-hex-osx",
-          "raw_label": "Mute",
+          "kind": "macro",
+          "label": "mucica",
+          "raw_label": "mucica",
           "row": 5
         },
         {
-          "assignment_type": "special",
-          "code": 30759,
+          "assignment_type": "macro",
+          "code": 30469,
           "col": 3,
           "color": [
-            40,
-            40,
-            40
+            128,
+            0,
+            255
           ],
-          "hex": "0x7827",
+          "hex": "0x7705",
           "index": 28,
-          "kind": "special",
-          "label": "Brightness +",
-          "raw_label": "Brightness +",
+          "kind": "macro",
+          "label": "smile",
+          "raw_label": "smile",
           "row": 2
         },
         {
@@ -2449,35 +2451,35 @@
           "row": 6
         },
         {
-          "assignment_type": "special",
-          "code": 30760,
+          "assignment_type": "macro",
+          "code": 30466,
           "col": 2,
           "color": [
-            40,
-            40,
-            40
+            128,
+            0,
+            255
           ],
-          "hex": "0x7828",
+          "hex": "0x7702",
           "index": 30,
-          "kind": "special",
-          "label": "Brightness −",
-          "raw_label": "Brightness −",
+          "kind": "macro",
+          "label": "joy",
+          "raw_label": "joy",
           "row": 2
         },
         {
-          "assignment_type": "special",
-          "code": 32135,
+          "assignment_type": "macro",
+          "code": 30470,
           "col": 4,
           "color": [
-            40,
-            40,
-            40
+            128,
+            0,
+            255
           ],
-          "hex": "0x7D87",
+          "hex": "0x7706",
           "index": 31,
-          "kind": "special",
-          "label": "← PC",
-          "raw_label": "← PC",
+          "kind": "macro",
+          "label": "+1",
+          "raw_label": "+1",
           "row": 2
         },
         {
@@ -2516,19 +2518,19 @@
           "row": 6
         },
         {
-          "assignment_type": "special",
-          "code": 32134,
+          "assignment_type": "macro",
+          "code": 30471,
           "col": 5,
           "color": [
-            40,
-            40,
-            40
+            128,
+            0,
+            255
           ],
-          "hex": "0x7D86",
+          "hex": "0x7707",
           "index": 34,
-          "kind": "special",
-          "label": "PC →",
-          "raw_label": "PC →",
+          "kind": "macro",
+          "label": "white check",
+          "raw_label": "white check",
           "row": 2
         },
         {
@@ -2550,36 +2552,35 @@
           "row": 6
         },
         {
-          "assignment_type": "modifier",
-          "code": 225,
+          "assignment_type": "macro",
+          "code": 30464,
           "col": 0,
           "color": [
+            128,
             0,
-            64,
             255
           ],
-          "hex": "0x00E1",
+          "hex": "0x7700",
           "index": 36,
-          "kind": "modifier",
-          "label": "Shift",
-          "profile": "unicode-hex-osx",
-          "raw_label": "Shift",
+          "kind": "macro",
+          "label": "facepalm",
+          "raw_label": "facepalm",
           "row": 2
         },
         {
-          "assignment_type": "special",
-          "code": 30752,
+          "assignment_type": "macro",
+          "code": 30465,
           "col": 1,
           "color": [
-            40,
-            40,
-            40
+            128,
+            0,
+            255
           ],
-          "hex": "0x7820",
+          "hex": "0x7701",
           "index": 37,
-          "kind": "special",
-          "label": "Toggle lighting",
-          "raw_label": "Toggle lighting",
+          "kind": "macro",
+          "label": "shrug",
+          "raw_label": "shrug",
           "row": 2
         },
         {
@@ -3020,20 +3021,19 @@
           "row": 0
         },
         {
-          "assignment_type": "raw",
-          "code": 42,
+          "assignment_type": "special",
+          "code": 30752,
           "col": 6,
           "color": [
-            255,
-            0,
-            0
+            40,
+            40,
+            40
           ],
-          "hex": "0x002A",
+          "hex": "0x7820",
           "index": 13,
-          "kind": "raw",
-          "label": "Bksp",
-          "profile": "unicode-hex-osx",
-          "raw_label": "Bksp",
+          "kind": "special",
+          "label": "Toggle lighting",
+          "raw_label": "Toggle lighting",
           "row": 4
         },
         {
@@ -3577,7 +3577,40 @@
   "macros": {
     "bytes_capacity": 4096,
     "bytes_used": 4096,
-    "entries": [],
+    "entries": [
+      {
+        "name": "facepalm",
+        "slot": 0
+      },
+      {
+        "name": "shrug",
+        "slot": 1
+      },
+      {
+        "name": "joy",
+        "slot": 2
+      },
+      {
+        "name": "mucica",
+        "slot": 3
+      },
+      {
+        "name": "1p",
+        "slot": 4
+      },
+      {
+        "name": "smile",
+        "slot": 5
+      },
+      {
+        "name": "+1",
+        "slot": 6
+      },
+      {
+        "name": "white check",
+        "slot": 7
+      }
+    ],
     "slot_capacity": 32
   },
   "name": "Stef Corne MX",
