@@ -1961,19 +1961,19 @@
         },
         {
           "assignment_type": "raw",
-          "code": 77,
+          "code": 82,
           "col": 3,
           "color": [
-            0,
-            224,
+            255,
+            255,
             255
           ],
-          "hex": "0x004D",
+          "hex": "0x0052",
           "index": 1,
           "kind": "raw",
-          "label": "End",
+          "label": "Up",
           "profile": "unicode-hex-osx",
-          "raw_label": "End",
+          "raw_label": "Up",
           "row": 4
         },
         {
@@ -2012,36 +2012,36 @@
         },
         {
           "assignment_type": "raw",
-          "code": 82,
+          "code": 74,
           "col": 4,
           "color": [
-            255,
-            255,
+            0,
+            224,
             255
           ],
-          "hex": "0x0052",
+          "hex": "0x004A",
           "index": 4,
           "kind": "raw",
-          "label": "Up",
+          "label": "Home",
           "profile": "unicode-hex-osx",
-          "raw_label": "Up",
+          "raw_label": "Home",
           "row": 4
         },
         {
           "assignment_type": "raw",
-          "code": 75,
+          "code": 77,
           "col": 2,
           "color": [
             0,
             224,
             255
           ],
-          "hex": "0x004B",
+          "hex": "0x004D",
           "index": 5,
           "kind": "raw",
-          "label": "Page up",
+          "label": "End",
           "profile": "unicode-hex-osx",
-          "raw_label": "Page up",
+          "raw_label": "End",
           "row": 4
         },
         {
@@ -2063,19 +2063,19 @@
         },
         {
           "assignment_type": "raw",
-          "code": 74,
+          "code": 75,
           "col": 5,
           "color": [
             0,
             224,
             255
           ],
-          "hex": "0x004A",
+          "hex": "0x004B",
           "index": 7,
           "kind": "raw",
-          "label": "Home",
+          "label": "Page up",
           "profile": "unicode-hex-osx",
-          "raw_label": "Home",
+          "raw_label": "Page up",
           "row": 4
         },
         {
@@ -2199,19 +2199,19 @@
         },
         {
           "assignment_type": "raw",
-          "code": 79,
+          "code": 81,
           "col": 3,
           "color": [
             255,
             255,
             255
           ],
-          "hex": "0x004F",
+          "hex": "0x0051",
           "index": 15,
           "kind": "raw",
-          "label": "Right",
+          "label": "Down",
           "profile": "unicode-hex-osx",
-          "raw_label": "Right",
+          "raw_label": "Down",
           "row": 5
         },
         {
@@ -2250,36 +2250,36 @@
         },
         {
           "assignment_type": "raw",
-          "code": 81,
+          "code": 80,
           "col": 4,
           "color": [
             255,
             255,
             255
           ],
-          "hex": "0x0051",
+          "hex": "0x0050",
           "index": 18,
           "kind": "raw",
-          "label": "Down",
+          "label": "Left",
           "profile": "unicode-hex-osx",
-          "raw_label": "Down",
+          "raw_label": "Left",
           "row": 5
         },
         {
           "assignment_type": "raw",
-          "code": 78,
+          "code": 79,
           "col": 2,
           "color": [
-            0,
-            224,
+            255,
+            255,
             255
           ],
-          "hex": "0x004E",
+          "hex": "0x004F",
           "index": 19,
           "kind": "raw",
-          "label": "Page down",
+          "label": "Right",
           "profile": "unicode-hex-osx",
-          "raw_label": "Page down",
+          "raw_label": "Right",
           "row": 5
         },
         {
@@ -2301,19 +2301,19 @@
         },
         {
           "assignment_type": "raw",
-          "code": 80,
+          "code": 78,
           "col": 5,
           "color": [
-            255,
-            255,
+            0,
+            224,
             255
           ],
-          "hex": "0x0050",
+          "hex": "0x004E",
           "index": 21,
           "kind": "raw",
-          "label": "Left",
+          "label": "Page down",
           "profile": "unicode-hex-osx",
-          "raw_label": "Left",
+          "raw_label": "Page down",
           "row": 5
         },
         {
@@ -2428,8 +2428,8 @@
           "hex": "0x7705",
           "index": 28,
           "kind": "macro",
-          "label": "smile",
-          "raw_label": "smile",
+          "label": ":)",
+          "raw_label": ":)",
           "row": 2
         },
         {
@@ -2462,8 +2462,8 @@
           "hex": "0x7702",
           "index": 30,
           "kind": "macro",
-          "label": "joy",
-          "raw_label": "joy",
+          "label": ":D",
+          "raw_label": ":D",
           "row": 2
         },
         {
@@ -3587,7 +3587,7 @@
         "slot": 1
       },
       {
-        "name": "joy",
+        "name": ":D",
         "slot": 2
       },
       {
@@ -3599,7 +3599,7 @@
         "slot": 4
       },
       {
-        "name": "smile",
+        "name": ":)",
         "slot": 5
       },
       {
